@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas do Amor - Delícias com Morango, Uva e Maçã</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --primary: #ff6b81;
+            --secondary: #ff4757;
+            --accent: #ff9f1c;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .logo-font {
+            font-family: 'Pacifico', cursive;
+        }
+        
+        .heart-beat {
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .fruit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .fruit-card {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 pb-16 md:pb-0">
+    <!-- Header/Navbar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center max-w-7xl">
+            <div class="flex items-center">
+                <i class="fas fa-heart text-red-500 text-2xl mr-2 heart-beat"></i>
+                <h1 class="logo-font text-2xl md:text-3xl text-pink-600">Receitas do Amor</h1>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-gray-700 hover:text-pink-600 font-medium">Início</a>
+                <a href="#produtos" class="text-gray-700 hover:text-pink-600 font-medium">Produtos</a>
+                <a href="#sobre" class="text-gray-700 hover:text-pink-600 font-medium">Sobre</a>
+                <a href="#contato" class="text-gray-700 hover:text-pink-600 font-medium">Contato</a>
+            </nav>
+            
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white shadow-lg z-50" id="mobile-menu">
+            <div class="flex justify-around items-center h-16">
+                <a href="#inicio" class="flex flex-col items-center justify-center text-pink-600 w-full h-full">
+                    <i class="fas fa-home text-xl"></i>
+                    <span class="text-xs mt-1">Início</span>
+                </a>
+                <a href="#produtos" class="flex flex-col items-center justify-center text-gray-600 w-full h-full">
+                    <i class="fas fa-store text-xl"></i>
+                    <span class="text-xs mt-1">Produtos</span>
+                </a>
+                <a href="#sobre" class="flex flex-col items-center justify-center text-gray-600 w-full h-full">
+                    <i class="fas fa-info-circle text-xl"></i>
+                    <span class="text-xs mt-1">Sobre</span>
+                </a>
+                <a href="#contato" class="flex flex-col items-center justify-center text-gray-600 w-full h-full">
+                    <i class="fas fa-envelope text-xl"></i>
+                    <span class="text-xs mt-1">Contato</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-gradient-to-r from-pink-100 to-red-100 py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center max-w-7xl">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Descubra as melhores <span class="text-pink-600">receitas com amor</span></h2>
+                <p class="text-lg text-gray-600 mb-6">Aprenda a preparar delícias irresistíveis com Morango, Uva e Maçã do Amor para compartilhar momentos especiais.</p>
+                <div class="flex space-x-4">
+                    <a href="#produtos" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded-full font-medium transition duration-300">Comprar Agora</a>
+                    <a href="#sobre" class="border-2 border-pink-600 text-pink-600 hover:bg-pink-50 px-6 py-3 rounded-full font-medium transition duration-300">Conheça Mais</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="https://midias.correio24horas.com.br/2025/07/24/disputa-pela-origem-do-doce-que-conquistou-o-brasil-2828108.jpeg" alt="Frutas do Amor" class="rounded-lg shadow-xl w-full max-w-md transform rotate-2 hover:rotate-0 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="produtos" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nossas <span class="text-pink-600">Receitas do Amor</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Deliciosas receitas para adoçar sua vida e encantar quem você ama.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Receita de Morango -->
+                <div class="fruit-card bg-white rounded-xl overflow-hidden shadow-lg p-6 border border-pink-100">
+                    <div class="relative h-48 mb-6 rounded-lg overflow-hidden">
+                        <img src="https://adonaconfeiteira.com.br/wp-content/uploads/2024/03/morango-do-amor.jpg" alt="Torta de Morango" class="w-full h-full object-cover">
+                        <div class="absolute top-2 right-2 bg-pink-600 text-white px-3 py-1 rounded-full text-sm font-bold">Favorita</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Receita do Morango do Amor</h3>
+                    <p class="text-gray-600 mb-4">Encante com a doçura que vende! Nossa receita do Morango do Amor é fácil de fazer, com ingredientes simples e o passo a passo ideal para conquistar clientes e faturar alto. Aprenda o ponto perfeito da calda, como deixar o morango brilhante e irresistível, e transforme essa delícia em um sucesso de vendas!
+
+</p>
+                    <div class="mt-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+                        <span class="text-xl font-bold text-pink-600">R$19,90</span>
+                        <a href="https://pay.kiwify.com.br/S0fOo3K" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-2 rounded-full font-medium transition duration-300 whitespace-nowrap">
+                            <i class="fas fa-shopping-cart mr-2"></i> Comprar Agora
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Receita de Uva -->
+                <div class="fruit-card bg-white rounded-xl overflow-hidden shadow-lg p-6 border border-purple-100">
+                    <div class="relative h-48 mb-6 rounded-lg overflow-hidden">
+                        <img src="https://i.pinimg.com/736x/c5/38/8b/c5388be7c24a189d270963696180fb71.jpg" alt="Geléia de Uva" class="w-full h-full object-cover">
+                        <div class="absolute top-2 right-2 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-bold">Fácil</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Receita da Uva do Amor</h3>
+                    <p class="text-gray-600 mb-4">Delicada, deliciosa e perfeita para lucrar! Nossa receita da Uva do Amor é prática, usa poucos ingredientes e traz o passo a passo certo para deixar as uvas brilhantes, crocantes e irresistíveis. Ideal para encantar clientes, vender muito e aumentar sua renda com uma apresentação linda e um sabor que conquista em cada mordida!</p>
+                    <div class="mt-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+                        <span class="text-xl font-bold text-purple-600">R$19,90</span>
+                        <a href="https://pay.kiwify.com.br/qfUKIpP" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-2 rounded-full font-medium transition duration-300 whitespace-nowrap">
+                            <i class="fas fa-shopping-cart mr-2"></i> Comprar Agora
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Receita de Maçã -->
+                <div class="fruit-card bg-white rounded-xl overflow-hidden shadow-lg p-6 border border-red-100">
+                    <div class="relative h-48 mb-6 rounded-lg overflow-hidden">
+                        <img src="https://www.comidaereceitas.com.br/wp-content/uploads/2018/06/delicious-caramel-apples-plate-with-tempting-caramel-drizzle-generative-ai-780x437.jpg" alt="Maçã do Amor" class="w-full h-full object-cover">
+                        <div class="absolute top-2 right-2 bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold">Clássico</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Receita da Maçã do Amor</h3>
+                    <p class="text-gray-600 mb-4">Deliciosa, clássica e ótima para lucrar! Nossa receita da Maçã do Amor é fácil, com poucos ingredientes e um passo a passo que garante maçãs brilhantes, crocantes e irresistíveis. Perfeita para encantar clientes, vender muito e aumentar sua renda com um sabor e visual que conquistam em cada mordida!</p>
+                    <div class="mt-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+                        <span class="text-xl font-bold text-red-600">R$19,90</span>
+                        <a href="https://pay.kiwify.com.br/Tzbxsfo" class="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-full font-medium transition duration-300 whitespace-nowrap">
+                            <i class="fas fa-shopping-cart mr-2"></i> Comprar Agora
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Promo Package -->
+            <div class="mt-8 bg-gradient-to-r from-pink-100 to-red-100 rounded-xl p-6 border-2 border-pink-300">
+                <div class="flex flex-col md:flex-row items-center justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Pacote Completo de Receitas do Amor</h3>
+                        <p class="text-gray-600">Leve todas as 3 receitas com <span class="font-bold text-pink-600">40% de desconto</span>!</p>
+                        <div class="mt-2 text-sm text-gray-500">
+                            <i class="fas fa-clock text-red-500 mr-1"></i>
+                            <span id="countdown" class="font-bold">Promoção termina em 15:00</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                        <div class="text-right">
+                            <span class="text-gray-500 line-through">R$59,70</span>
+                            <div class="text-2xl font-bold text-pink-600">R$29,99</div>
+                        </div>
+                        <a href="https://pay.kiwify.com.br/HLHzLHa" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded-full font-medium transition duration-300 whitespace-nowrap">
+                            Comprar Pacote <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+   
+
+    <!-- About Section -->
+    <section id="sobre" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <img src="https://www.agenciaminas.mg.gov.br/ckeditor_assets/pictures/12195/content_morango_semi-hidroponico.jpg" alt="Sobre Nós" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Nossa <span class="text-pink-600">História de Amor</span></h2>
+                    <p class="text-lg text-gray-600 mb-4">Tudo começou com um pequeno pomar familiar onde cultivávamos frutas com muito carinho. Percebemos que quando as frutas eram colhidas no momento certo e tratadas com atenção especial, seu sabor se tornava verdadeiramente mágico.</p>
+                    <p class="text-lg text-gray-600 mb-6">Hoje, compartilhamos essa magia com você através das nossas Frutas do Amor, selecionadas uma a uma para garantir a melhor experiência de sabor.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
+                            <i class="fas fa-heart text-pink-600 text-xl mr-3"></i>
+                            <span class="font-medium">Cultivadas com amor</span>
+                        </div>
+                        <div class="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
+                            <i class="fas fa-leaf text-green-600 text-xl mr-3"></i>
+                            <span class="font-medium">100% naturais</span>
+                        </div>
+                        <div class="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
+                            <i class="fas fa-truck text-blue-600 text-xl mr-3"></i>
+                            <span class="font-medium">Entrega rápida</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-pink-50">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">O que dizem sobre nossas <span class="text-pink-600">Frutas do Amor</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">A felicidade de nossos clientes é nossa maior recompensa.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Comprei a receita do Morango do Amor e em apenas 2 dias já faturei R$500! Fácil de fazer, clientes adoraram o sabor e o visual perfeito. Recomendo muito para quem quer começar a lucrar rápido com doces!</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Cliente" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-medium">Ana Carolina</h4>
+                            <p class="text-sm text-gray-500">São Paulo</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">A receita da Uva do Amor é simplesmente incrível! Em 2 semanas consegui faturar R$2.000 vendendo em festas e eventos. A calda fica brilhante, as uvas ficam crocantes, tudo muito fácil de fazer. Super vale a pena!</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Cliente" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-medium">Ricardo Almeida</h4>
+                            <p class="text-sm text-gray-500">Rio de Janeiro</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Fiz a receita da Maçã do Amor e em 5 dias já tinha vendido R$500! Os clientes adoraram o sabor e a apresentação. Receita prática, com ingredientes simples e resultado profissional. Estou muito satisfeita.</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Cliente" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-medium">Fernanda Silva</h4>
+                            <p class="text-sm text-gray-500">Belo Horizonte</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-gradient-to-r from-pink-500 to-red-500 text-white">
+        <div class="container mx-auto px-4 text-center max-w-7xl">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Receba Ofertas Especiais</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto">Inscreva-se em nossa newsletter e seja o primeiro a saber sobre nossas promoções e novidades.</p>
+            
+            <form class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Seu melhor e-mail" class="flex-grow px-4 py-3 rounded-l-lg focus:outline-none text-gray-800">
+                <button type="submit" class="bg-pink-800 hover:bg-pink-900 px-6 py-3 rounded-r-lg font-medium transition duration-300">
+                    Inscrever <i class="fas fa-paper-plane ml-2"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contato" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Entre em <span class="text-pink-600">Contato</span></h2>
+                    <p class="text-lg text-gray-600 mb-6">Tem dúvidas ou sugestões? Adoraríamos ouvir você!</p>
+                    
+                    <div class="space-y-4">
+                      
+                        
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt text-pink-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Telefone</h4>
+                                <p class="text-gray-600">(11) 98362-4421</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-pink-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">E-mail</h4>
+                                <p class="text-gray-600">morangodoamorg@gmail.com
+</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                   
+                </div>
+                
+                <div class="md:w-1/2">
+                    <form class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Seu Nome</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Seu E-mail</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Sua Mensagem</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded-lg font-medium w-full transition duration-300">
+                            Enviar Mensagem <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 Frutas do Amor. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-pink-600 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                }
+            });
+        });
+
+        // Countdown timer for promo
+        function startCountdown() {
+            let minutes = 15;
+            let seconds = 0;
+            
+            const countdownElement = document.getElementById('countdown');
+            
+            const timer = setInterval(() => {
+                if (seconds === 0) {
+                    if (minutes === 0) {
+                        clearInterval(timer);
+                        countdownElement.innerHTML = 'Promoção encerrada!';
+                        return;
+                    }
+                    minutes--;
+                    seconds = 59;
+                } else {
+                    seconds--;
+                }
+                
+                const formattedSeconds = seconds < 10 ? `0${seconds}` : seconds;
+                countdownElement.innerHTML = `Promoção termina em ${minutes}:${formattedSeconds}`;
+                
+                if (minutes < 2) {
+                    countdownElement.classList.add('text-red-600');
+                }
+            }, 1000);
+        }
+        
+        // Start countdown when page loads
+        window.addEventListener('load', startCountdown);
+    </script>
+</body>
+</html>
